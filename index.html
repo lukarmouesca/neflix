@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <title>Jazmin y Luka | Netflix</title>
+  <link rel="stylesheet" href="style.css">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+</head>
+
+<body>
+
+  <header class="navbar">
+    <h1 class="logo">NETFLIX</h1>
+  </header>
+
+  <section class="hero">
+    <div class="overlay"></div>
+    <div class="hero-content">
+      <span class="serie">N · SERIE</span>
+      <h2>Jazmin y Luka</h2>
+
+      <div class="info">
+        <span class="top">TOP 1</span>
+        <span>25 de Enero</span>
+        <span>Temporada 1</span>
+      </div>
+
+      <p class="descripcion">
+        Si mi vida fuera un catálogo, vos serías la única serie que vería una y otra vez.
+        Cada día a tu lado se siente como el estreno de una nueva temporada.
+      </p>
+
+      <div class="buttons">
+        <button class="play">▶ Reproducir Trailer</button>
+        <button class="info-btn">ℹ Más info</button>
+      </div>
+    </div>
+  </section>
+
+  <section class="episodios">
+    <h3>Episodios</h3>
+
+    <div class="galeria">
+      <img src="Foto 1.jpeg" alt="episodio 1">
+      <img src="Foto 2.jpeg" alt="episodio 2">
+      <img src="Foto 3.jpeg" alt="episodio 3">
+      <img src="Foto 4.jpg" alt="episodio 4">
+      <!-- Acá podés seguir agregando más -->
+    </div>
+  </section>
+
+  <!-- REPRODUCTOR -->
+<div id="player" class="player hidden">
+  <video id="video" src="intro.mp4"></video>
+
+  <div class="controls">
+    <button onclick="volver()">⬅</button>
+    <button onclick="atrasar()">⏪ 10s</button>
+    <button onclick="playPause()">▶ / ⏸</button>
+    <button onclick="adelantar()">10s ⏩</button>
+    <button onclick="pantallaCompleta()">⛶</button>
+  </div>
+</div>
+
+<!-- CARTA OCULTA -->
+<div id="carta" class="carta hidden">
+  <div class="carta-contenido">
+    <h2>Para vos ❤️</h2>
+    <p>
+      No sos una etapa, ni un capítulo.
+      Sos la historia que siempre quiero volver a ver.
+      Gracias por existir en mi vida.
+    </p>
+    <button onclick="cerrarCarta(hidden)">Cerrar</button>
+    <button class="info-btn" onclick="abrirCarta(hidden)">ℹ Más info</button>
+  </div>
+</div>
+
+</body>
+<script src="script.js"></script>
+
+</html>
